@@ -15,6 +15,10 @@
 #define PHYS_SDRAM_1_SIZE		0x40000000	/* Max 1 GB RAM */
 #define CFG_SYS_SDRAM_BASE		PHYS_SDRAM_1
 
+#define CONFIG_SPL_SERIAL
+#define CONFIG_SPL_LIBCOMMON_SUPPORT
+#define CONFIG_SPL_LIBGENERIC_SUPPORT
+
 /* UBI and NAND partitioning */
 
 /* Extra Environment */
